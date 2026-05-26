@@ -1,0 +1,21 @@
+target/
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Oracle Wallet / credenciales
+Wallet/
+wallet/
+*.sso
+*.p12
+*.ora
+ojdbc.properties
+
+# Variables locales
+.env
